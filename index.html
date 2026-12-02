@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Nexora Assist - VELORA Fashion virtual shopping assistant">
+
+  <title>Nexora Assist | VELORA Fashion</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="app">
+
+    <!-- HEADER -->
+    <header class="chat-header">
+
+      <div class="brand">
+        <div class="brand-icon">N</div>
+
+        <div class="brand-details">
+          <h1>Nexora Assist</h1>
+          <p>Virtual Shopping Assistant</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+
+        <span class="status">
+          <span class="status-dot"></span>
+          Online
+        </span>
+
+        <button
+          id="clearChat"
+          class="clear-btn"
+          type="button"
+          aria-label="Clear conversation"
+        >
+          <span>↻</span>
+          New chat
+        </button>
+
+      </div>
+
+    </header>
+
+
+    <!-- CHAT AREA -->
+    <section class="chat-area">
+
+      <!-- BUSINESS PROFILE -->
+      <div class="business-info">
+
+        <div class="business-logo">V</div>
+
+        <h2>VELORA Fashion</h2>
+
+        <p>Discover your style. Define your elegance.</p>
+
+        <span class="business-category">
+          FASHION & LIFESTYLE
+        </span>
+
+      </div>
+
+
+      <!-- CONVERSATION DIVIDER -->
+      <div class="date-divider">
+        <span>Start a conversation</span>
+      </div>
+
+
+      <!-- MESSAGES -->
+      <div
+        class="messages"
+        id="messages"
+        aria-live="polite"
+        aria-label="Chat messages"
+      >
+
+        <div class="message bot-message">
+
+          <div class="avatar">N</div>
+
+          <div class="message-content">
+
+            <span class="sender">Nexora Assist</span>
+
+            <div class="bubble">
+              Welcome to VELORA Fashion!
+
+              I'm your virtual shopping assistant. I can help you explore
+              our collections, ask about products, find prices and get
+              information about shopping with us.
+
+              What would you like to know today?
+            </div>
+
+            <span class="message-time">Just now</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- TYPING INDICATOR -->
+      <div
+        class="typing-indicator"
+        id="typingIndicator"
+        hidden
+      >
+
+        <div class="avatar">N</div>
+
+        <div class="typing-bubble">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CHAT CONTROLS -->
+    <section class="chat-controls">
+
+      <p class="suggestion-heading">
+        HOW CAN I HELP YOU?
+      </p>
+
+
+      <!-- SUGGESTED QUESTIONS -->
+      <div class="suggestions">
+
+        <button
+          class="suggestion"
+          type="button"
+          data-message="Show me your latest collection."
+        >
+          Latest collection
+        </button>
+
+        <button
+          class="suggestion"
+          type="button"
+          data-message="What products do you sell?"
+        >
+          Browse products
+        </button>
+
+        <button
+          class="suggestion"
+          type="button"
+          data-message="How much do your products cost?"
+        >
+          Product prices
+        </button>
+
+        <button
+          class="suggestion"
+          type="button"
+          data-message="What are your delivery options?"
+        >
+          Delivery information
+        </button>
+
+        <button
+          class="suggestion"
+          type="button"
+          data-message="Can I exchange or return an item?"
+        >
+          Returns & exchanges
+        </button>
+
+        <button
+          class="suggestion"
+          type="button"
+          data-message="How can I contact VELORA Fashion?"
+        >
+          Contact support
+        </button>
+
+      </div>
+
+
+      <!-- MESSAGE INPUT -->
+      <form id="chatForm" class="input-area">
+
+        <input
+          type="text"
+          id="messageInput"
+          name="message"
+          placeholder="Ask VELORA anything..."
+          autocomplete="off"
+          maxlength="1000"
+          required
+        >
+
+        <button
+          type="submit"
+          id="sendButton"
+          aria-label="Send message"
+        >
+
+          <svg
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path d="M22 2 11 13"></path>
+            <path d="m22 2-7 20-4-9-9-4Z"></path>
+          </svg>
+
+        </button>
+
+      </form>
+
+
+      <!-- FOOTER -->
+      <p class="disclaimer">
+        Powered by <strong>Nexora Digital</strong>
+        <span>·</span>
+        Chatbot demonstration
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
